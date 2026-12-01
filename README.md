@@ -5,6 +5,10 @@ connecting two MAME instances on one computer for four-player play.
 
 This run on an unmodified `puyopuy2.zip` rom on stock MAME.
 
+> **Looking for an easier way to play?** [puyo2mdlink](https://github.com/tbender4/puyo2mdlink) brings this 4-player link
+> mode to the Mega Drive / Genesis version. It runs in BizHawk or MAME with two linked
+> consoles and is the more accessible option.
+
 ![side-by-side](./PuyoPuyo2/images/Screenshot%202026-09-11%20131908.png)
 
 ## Disclaimer
